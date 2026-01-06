@@ -1,0 +1,397 @@
+.service-page {
+    width: 100%;
+    height: 50vh;
+    background: rgb(255, 159, 103, 0.1);
+}
+
+.hero {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.hero-title {
+    /* max-width: 40%; */
+    padding-left: 70px;
+
+}
+
+.hero .hero-title h1 {
+    font-family: "Raleway", sans-serif;
+    color: #010A44;
+    font-style: normal;
+    text-transform: capitalize;
+    font-size: 60px;
+    font-weight: 700;
+    color: #0a0a3c;
+
+}
+
+.hero-title p {
+    color: grey;
+    margin-top: 20px;
+    margin-left: 10px;
+
+}
+
+.hero-img img {
+    width: 650px;
+    height: 240px;
+    object-fit: cover;
+
+
+}
+
+/* hero end */
+/* servace area start */
+.service {
+    background-color: var(--light);
+    height: 230vh;
+    width: 100%;
+    margin-top: -90px;
+
+}
+
+.services-contact {
+    width: 70%;
+    margin: 90px auto;
+    padding-left: 50px;
+
+}
+
+.services-contact h5 {
+    margin-left: 40%;
+    font-size: 15px;
+    font-weight: 600;
+    color: #1D2547;
+    margin-bottom: 30px;
+    padding-top: 60px;
+
+
+}
+
+.services-contact h1 {
+    color: #072366;
+    font-size: 40px;
+    line-height: 1.3;
+}
+
+/* team */
+
+.container-service {
+    width: 95%;
+    display: flex;
+    flex: 1 1 200px;
+    flex-wrap: wrap;
+    row-gap: 15px;
+    margin: 0px auto;
+    padding-left: 40px;
+}
+
+.card-service {
+    margin-left: 30px;
+    position: relative;
+}
+
+img {
+    width: 350px;
+    height: 420px;
+    text-align: center;
+}
+
+.description-service {
+    width: 100%;
+    margin: 0px auto;
+    padding-left: 20px;
+    position: absolute;
+    top: 30%;
+    left: 10px;
+    color: white;
+}
+
+.description-service h3 {
+
+    font-size: 20px;
+    font-weight: 700;
+    font-family: "Muli", sans-serif;
+    margin-left: 50px;
+}
+
+.description-service p {
+    font-family: "Muli", sans-serif;
+
+    font-size: 17px;
+    padding: 15px 15px;
+    margin-bottom: 20px;
+    line-height: 1.6;
+    margin-right: 30px;
+}
+
+.description-service button {
+    margin-left: 45px;
+    padding: 12px 25px;
+    font-size: 15px;
+    border: none;
+    text-transform: capitalize;
+    border-radius: 25px;
+    font-weight: 600;
+    background: linear-gradient(to left, #FF9F67, #ec8b53, #FF9F67);
+    color: #ffff;
+
+}
+
+/* service erea end */
+/* want to work start */
+.want-to-work {
+    width: 100%;
+    height: 50vh;
+    background-color: rgb(255, 159, 103, 0.1);
+}
+
+.container-want-to-work {
+    width: 80%;
+    padding: 80px;
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+/* right caption */
+.want-to-work-caption h2 {
+    font-family: "Raleway", sans-serif;
+    color: #010A44;
+    margin-top: 0px;
+    font-size: 35px;
+    font-weight: 700;
+    line-height: 1.5;
+    font-style: normal;
+}
+
+.want-to-work-caption p {
+    font-size: 18px;
+    margin-bottom: 0;
+    font-family: "Muli", sans-serif;
+    color: #10285d;
+    font-size: 16px;
+    line-height: 30px;
+    margin-top: 15px;
+    font-weight: normal
+}
+
+/* left caption */
+.want-to-work-appointment {
+    padding-left: 70px;
+}
+
+.want-to-work-appointment button {
+    border: none;
+    padding: 20px 65px 19px 33px;
+    text-transform: capitalize;
+    border-radius: 30px;
+    cursor: pointer;
+    color: #fff;
+    display: inline-block;
+    font-size: 18px;
+    font-weight: 600;
+    background-size: 200%;
+    transition: 0.6s;
+    background-image: linear-gradient(to left, #FF9F67, #ec8b53, #FF9F67);
+    background-position: right;
+}
+
+.want-to-work-appointment i {
+    padding: 15px 65px 20px 31px;
+    text-transform: capitalize;
+    border-radius: 0px;
+    cursor: pointer;
+    color: #FD8F5F;
+    display: inline-block;
+    font-size: 16px;
+    background: none;
+}
+
+/* want to work end */
+/* footer start */
+.footer {
+    width: 100%;
+    height: 80vh;
+    background: #020b3c;
+}
+
+.footer-container {
+    width: 100%;
+    /* padding: 50px; */
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.footer-box {
+    margin: 40px 50px;
+}
+
+.footer-logo {
+    width: 90px;
+
+}
+
+.footer-logo img {
+    width: 100%;
+    height: 40px;
+    color: white;
+
+}
+
+.footer-box p {
+    color: #9DA4AB;
+    font-size: 16px;
+    line-height: 2;
+}
+
+.footer-social ul {
+    display: flex;
+    gap: 15px;
+    margin-top: 50px;
+}
+
+.footer-social ul li {
+    list-style-type: none;
+}
+
+.footer-social img {
+    width: 20px;
+    height: 20px;
+    border-radius: 10px;
+}
+
+.footer-social ul li a:hover {
+    color: #FD8F5F;
+}
+
+.footer-box h3 {
+    color: #fff;
+    font-size: 24px;
+    margin-bottom: 40px;
+    font-weight: 600;
+    font-family: "Raleway", sans-serif;
+}
+
+.footer-box ul {
+    list-style-type: none;
+}
+
+.footer-box ul li {
+    padding-top: 10px;
+
+}
+
+.footer-box ul li a:hover {
+    color: #ffff;
+    border-bottom: 1px solid #ffff;
+}
+
+.footer-box ul li a {
+    color: #9DA4AB;
+    font-weight: 300;
+    font-size: 16px;
+    text-decoration: underline transparent;
+}
+
+.footer-box.phone {
+    color: #ff8c42;
+    font-size: 22px;
+    margin-top: 15px;
+}
+
+.footer-bottom {
+    padding-left: 50px;
+    padding-top: 90px;
+
+    font-size: 14px;
+    color: #ffff;
+}
+
+.footer-bottom .colorip {
+    color: #ff8c42;
+}
+
+/* footer end */
+/* media quary start */
+@media (max-width: 576px) {
+
+    /*hero*/
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+
+    .hero-title {
+        margin-left: 0;
+    }
+
+    .hero .hero-title h1 {
+        font-size: 32px;
+    }
+
+    .hero-img img {
+        width: 100%;
+        height: auto;
+    }
+
+    .container-want-to-work {
+        flex-direction: column;
+        padding: 30px;
+        text-align: center;
+    }
+
+    .want-to-work-appointment {
+        padding-left: 0;
+        margin-top: 20px;
+    }
+
+    /* footer */
+    .footer {
+        height: auto;
+    }
+
+    .footer-container {
+        flex-direction: column;
+    }
+}
+
+/* TABLET */
+@media (max-width: 992px) {
+
+    /*hero*/
+    .hero {
+        gap: 30px;
+    }
+
+    .hero-title {
+        margin-left: 5%;
+    }
+
+    .hero .hero-title h1 {
+        font-size: 42px;
+    }
+
+    /*want to work*/
+    .container-want-to-work {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .want-to-work-appointment {
+        padding-left: 0;
+        margin-top: 25px;
+    }
+
+    /*footer*/
+    .footer {
+        height: auto;
+    }
+}

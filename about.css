@@ -1,0 +1,877 @@
+.about-page {
+    width: 100%;
+    height: 70vh;
+    background: rgb(255, 159, 103, 0.1);
+}
+
+.hero {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 90px;
+}
+
+.hero-title {
+    margin-left: 19%;
+
+}
+
+.hero .hero-title h1 {
+    font-family: "Raleway", sans-serif;
+    color: #010A44;
+    margin-top: 0px;
+    font-style: normal;
+    text-transform: capitalize;
+    font-size: 55px;
+    font-weight: 700;
+    color: #0a0a3c;
+
+}
+
+.hero-title p {
+    color: grey;
+    margin-top: 20px;
+    margin-left: 10px;
+
+}
+
+.hero-img img {
+    width: 650px;
+    height: 240px;
+    object-fit: cover;
+
+
+}
+
+/* about era 1 start */
+.about-erea01 {
+    width: 100%;
+    height: 120vh;
+    background-color: var(--light);
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+/* right content */
+
+.about-img1 {
+    background: url(Assets/image/about-img1.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 500vh;
+    margin-top: 40px;
+
+
+
+
+}
+
+/* left contact */
+.section-title-about-erea01 {
+    height: 30%;
+    margin-left: 40px;
+    padding-right: 60px;
+    margin-top: 40px;
+}
+
+.section-title-about-erea01 h2 {
+    padding-bottom: 50px;
+    font-size: 40px;
+    display: block;
+    color: #072366;
+    font-weight: 700;
+    text-transform: normal;
+    line-height: 1.4;
+    font-family: "Raleway", sans-serif;
+}
+
+.section-title-about-erea01 p {
+    font-family: "Muli", sans-serif;
+    color: #10285d;
+    line-height: 30px;
+    margin-bottom: 15px;
+    font-weight: normal;
+    line-height: 2.1;
+}
+
+.footer-tittles .pera-bottom {
+    font-family: "Muli", sans-serif;
+    color: #10285d;
+    line-height: 30px;
+    font-weight: normal;
+    line-height: 4;
+    margin-bottom: 20px;
+}
+
+.footer-tittles h2 {
+    font-family: "Raleway", sans-serif;
+    color: #010A44;
+    margin-top: 20px;
+    font-style: normal;
+    font-size: 2.7rem;
+    font-weight: 400;
+    text-transform: normal;
+
+}
+
+/* about erea 02 start */
+.about-erea-02 {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+
+
+}
+
+/* left content */
+.left-caption {
+    margin-left: 20px;
+    margin-top: 20px;
+}
+
+.section-title-about-erea-02 {
+    margin-top: 20px;
+
+
+}
+
+.section-title-about-erea-02 .title {
+    color: #072366;
+    font-size: 35px;
+    font-weight: 600;
+    text-transform: normal;
+    line-height: 1.4;
+    margin-left: 35px;
+    padding-top: 40px;
+    padding-bottom: 30px;
+
+}
+
+.single-card {
+    padding-top: 25px;
+}
+
+.single-card p {
+    color: #010A44;
+    font-size: 17px;
+    font-weight: 400;
+    padding: 5px 15px 1px 41px;
+    border-bottom: 1px solid #EFEFEF;
+    align-items: center;
+
+}
+
+.single-card .plus {
+    padding-top: 30px;
+    color: #FD8F5F;
+    font-size: 20px;
+    font-weight: 400;
+}
+
+/* right content */
+
+.about-img2 {
+    width: 600px;
+    height: 500px;
+}
+
+.about-img2 img {
+    width: 100%;
+    height: 100%;
+}
+
+/* overview card in right content about02 */
+.overview-card {
+    display: flex;
+    gap: 20px;
+    border-radius: 20px;
+    margin-left: 20px;
+
+
+}
+
+.achievement-cards .icons {
+    width: 15px;
+}
+
+.achievement-cards {
+    background: #ffff;
+    align-items: center;
+    padding: 10px 30px;
+    border-radius: 20px;
+    margin-right: 10px;
+    box-shadow: 0 15px 25px rgba(253, 143, 95, 0.1);
+    margin-top: -90px;
+
+}
+
+
+.achievement-goals {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.achievement-goals h3 {
+    color: #FD8F5F;
+    font-family: "Raleway", sans-serif;
+    font-size: 30px;
+    font-weight: 600;
+    font-style: normal;
+    padding-left: 15px;
+    line-height: 2;
+}
+
+.achievement-cards p {
+    color: #010A44;
+    line-height: 2;
+    font-weight: normal;
+}
+
+/* about erea 02 end */
+/* testinominal erea start */
+
+.testinominal-page {
+    width: 100%;
+    height: 75vh;
+    margin-top: -55px;
+    background: rgb(255, 159, 103, 0.1);
+}
+
+.testinominal-caption {
+    width: 60%;
+    padding-top: 70px;
+    padding-left: 25%;
+}
+
+.testinominal-caption img {
+    width: 120px;
+    height: 100px;
+    margin-left: -75px;
+}
+
+.testinominal-caption p {
+    margin-top: -40px;
+    font-size: 20px;
+    font-weight: lighter;
+    color: #010A44;
+    line-height: 1.6;
+    font-family: "Muli", sans-serif;
+
+}
+
+/* testominal info */
+.testinominal-info {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+
+}
+
+.img-testinominal img {
+    width: 80px;
+    height: 80px;
+    margin-top: 50px;
+
+}
+
+.testinominal-content {
+    margin-top: 60px;
+}
+
+.testinominal-content p {
+    color: #1D2547;
+    font-size: 22px;
+    font-weight: 500;
+    line-height: 1.5;
+
+}
+
+.testinominal-content span {
+    color: #646D77;
+    font-family: "Muli", sans-serif;
+    margin-bottom: 15px;
+    font-weight: normal;
+}
+
+/* testinominal erea end */
+/* home blog start */
+.home-blog {
+    width: 100%;
+    height: 120vh;
+}
+
+.section-title-home-blog {
+    width: 70%;
+    margin: 60px auto;
+    padding-left: 50px;
+}
+
+.section-title-home-blog h5 {
+    margin-left: 40%;
+    font-size: 15px;
+    font-weight: 600;
+    color: #1D2547;
+    margin-bottom: 30px;
+    padding-top: 60px;
+}
+
+.section-title-home-blog h1 {
+    color: #072366;
+    font-size: 40px;
+    line-height: 1.3;
+    padding-left: 90px;
+}
+
+.cointaner-home-blog {
+    width: 100%;
+    display: flex;
+    margin: 50px auto;
+
+}
+
+.card-home-blog img {
+    width: 370px;
+    height: 263px;
+}
+
+.description-home-blog {
+    margin-top: 20px;
+}
+
+.description-home-blog h5 {
+    font-size: 24px;
+    line-height: 1.4;
+    margin-bottom: 12px;
+    font-weight: 600;
+    display: block;
+    color: #010A44;
+}
+
+.description-home-blog p {
+    font-family: "Muli", sans-serif;
+    color: #10285d;
+    font-size: 16px;
+    line-height: 30px;
+    margin-bottom: 15px;
+    font-weight: normal;
+    line-height: 1.9;
+}
+
+/* home blog end */
+/* office environmenr erea start */
+.office-environment {
+    background: url(./Assets/image/section_bg02.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+    width: 100%;
+    height: 140vh;
+    position: relative;
+}
+
+.section-tittle-office-environment {
+    width: 50%;
+    height: 100vh;
+    background-color: #fff3ec;
+    position: absolute;
+    top: 15%;
+    left: 5%;
+}
+
+.content-office-environment {
+    margin: 80px;
+
+}
+
+.content-office-environment h2 {
+    padding-top: 40px;
+    padding-left: 20px;
+    color: #072366;
+    font-family: "Raleway", sans-serif;
+    font-size: 34px;
+    font-weight: 700;
+    text-transform: normal;
+    line-height: 1.4;
+}
+
+.content-office-environment p {
+    padding-top: 30px;
+    padding-left: 20px;
+    font-family: "Muli", sans-serif;
+    color: #1D2547;
+    font-size: 16px;
+    line-height: 30px;
+    margin-bottom: 15px;
+    font-weight: normal;
+}
+
+/* office environment end */
+/* team erea start */
+.team-erea {
+    width: 100%;
+    height: 130vh;
+}
+
+.section-title-team h5 {
+    margin-left: 45%;
+    font-size: 15px;
+    font-weight: 600;
+    color: #1D2547;
+    margin-bottom: 30px;
+    padding-top: 60px;
+}
+
+.section-title-team h1 {
+    color: #072366;
+    font-size: 40px;
+    line-height: 1.3;
+    padding-left: 35%;
+}
+
+/* team section */
+.container-team {
+    width: 100%;
+    margin: 50px auto;
+}
+
+.team-section {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    gap: 30px;
+}
+
+/* CARD */
+.team-card {
+    width: 280px;
+}
+
+.team-img {
+    position: relative;
+}
+
+.team-img img {
+    width: 100%;
+    height: 320px;
+    border-radius: 15px;
+}
+
+/* SOCIAL OVERLAY */
+.team-social {
+    width: 90%;
+    position: absolute;
+    bottom: 5px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(1, 10, 68, 0.7);
+    padding: 15px;
+    border-radius: 15px;
+}
+
+.team-social ul {
+    display: flex;
+    gap: 20px;
+    padding-left: 80px;
+}
+
+.team-social img {
+    width: 15px;
+    height: 15px;
+}
+
+.team-description {
+    margin-top: 20px;
+}
+
+.team-description h3 {
+    color: #2c234d;
+    font-family: "Muli", sans-serif;
+    font-weight: 400;
+    font-size: 28px;
+    line-height: 13px;
+    margin-bottom: 12px;
+}
+
+.team-description h3 a:hover {
+    color: #FD8F5F;
+}
+
+.team-description p {
+    color: #2c234d;
+    font-size: 16px;
+    font-family: "Muli", sans-serif;
+    line-height: 30px;
+    font-weight: normal;
+}
+
+/* team erea end */
+/* want to work start */
+.want-to-work {
+    width: 100%;
+    height: 50vh;
+    background-color: rgb(255, 159, 103, 0.1);
+}
+
+.container-want-to-work {
+    width: 80%;
+    padding: 80px;
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+/* right caption */
+.want-to-work-caption h2 {
+    font-family: "Raleway", sans-serif;
+    color: #010A44;
+    margin-top: 0px;
+    font-size: 35px;
+    font-weight: 700;
+    line-height: 1.5;
+    font-style: normal;
+}
+
+.want-to-work-caption p {
+    font-size: 18px;
+    margin-bottom: 0;
+    font-family: "Muli", sans-serif;
+    color: #10285d;
+    font-size: 16px;
+    line-height: 30px;
+    margin-top: 15px;
+    font-weight: normal
+}
+
+/* left caption */
+.want-to-work-appointment {
+    padding-left: 70px;
+}
+
+.want-to-work-appointment button {
+    border: none;
+    padding: 20px 65px 19px 33px;
+    text-transform: capitalize;
+    border-radius: 30px;
+    cursor: pointer;
+    color: #fff;
+    display: inline-block;
+    font-size: 18px;
+    font-weight: 600;
+    background-size: 200%;
+    transition: 0.6s;
+    background-image: linear-gradient(to left, #FF9F67, #ec8b53, #FF9F67);
+    background-position: right;
+}
+
+.want-to-work-appointment i {
+    padding: 15px 65px 20px 31px;
+    text-transform: capitalize;
+    border-radius: 0px;
+    cursor: pointer;
+    color: #FD8F5F;
+    display: inline-block;
+    font-size: 16px;
+    background: none;
+}
+
+/* want to work end */
+/* footer start */
+.footer {
+    width: 100%;
+    height: 80vh;
+    background: #020b3c;
+}
+
+.footer-container {
+    width: 100%;
+    /* padding: 50px; */
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.footer-box {
+    margin: 40px 50px;
+}
+
+.footer-logo {
+    width: 90px;
+
+}
+
+.footer-logo img {
+    width: 100%;
+    height: 40px;
+    color: white;
+
+}
+
+.footer-box p {
+    color: #9DA4AB;
+    font-size: 16px;
+    line-height: 2;
+}
+
+.footer-social ul {
+    display: flex;
+    gap: 15px;
+    margin-top: 50px;
+}
+
+.footer-social ul li {
+    list-style-type: none;
+}
+
+.footer-social img {
+    width: 20px;
+    height: 20px;
+    border-radius: 10px;
+}
+
+.footer-social ul li a:hover {
+    color: #FD8F5F;
+}
+
+.footer-box h3 {
+    color: #fff;
+    font-size: 24px;
+    margin-bottom: 40px;
+    font-weight: 600;
+    font-family: "Raleway", sans-serif;
+}
+
+.footer-box ul {
+    list-style-type: none;
+}
+
+.footer-box ul li {
+    padding-top: 10px;
+
+}
+
+.footer-box ul li a:hover {
+    color: #ffff;
+    border-bottom: 1px solid #ffff;
+}
+
+.footer-box ul li a {
+    color: #9DA4AB;
+    font-weight: 300;
+    font-size: 16px;
+    text-decoration: underline transparent;
+}
+
+.footer-box.phone {
+    color: #ff8c42;
+    font-size: 22px;
+    margin-top: 15px;
+}
+
+.footer-bottom {
+    padding-left: 50px;
+    padding-top: 90px;
+
+    font-size: 14px;
+    color: #ffff;
+}
+
+.footer-bottom .colorip {
+    color: #ff8c42;
+}
+
+/* footer end */
+/* media query */
+@media (max-width: 576px) {
+
+  /*hero*/
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+  }
+
+  .hero-title {
+    margin-left: 0;
+  }
+
+  .hero .hero-title h1 {
+    font-size: 32px;
+  }
+
+  .hero-img img {
+    width: 100%;
+    height: auto;
+  }
+
+  /* about erea 1 */
+  .about-erea01 {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .about-img1 {
+    width: 100%;
+    height: 250px;
+  }
+
+  .section-title-about-erea01 {
+    margin-left: 15px;
+    padding-right: 15px;
+  }
+
+/* ABOUT AREA 02  */ 
+  .about-erea-02 {
+    flex-direction: column;
+  }
+
+  .about-img2 {
+    width: 100%;
+    height: auto;
+  }
+
+  /* testominla */
+  .testinominal-page {
+    height: auto;
+    padding-bottom: 40px;
+  }
+
+  .testinominal-caption {
+    width: 90%;
+    padding-left: 5%;
+  }
+
+  /* blog*/
+  .cointaner-home-blog {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card-home-blog img {
+    width: 100%;
+    height: auto;
+  }
+
+  /*team*/
+  .team-section {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .team-card {
+    width: 90%;
+  }
+
+  .team-img img {
+    height: auto;
+    object-fit: cover;
+  }
+
+  .team-description h3 {
+    font-size: 22px;
+    line-height: 1.3;
+  }
+
+  .team-description p {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  /*want to work*/
+  .container-want-to-work {
+    flex-direction: column;
+    padding: 30px;
+    text-align: center;
+  }
+
+  .want-to-work-appointment {
+    padding-left: 0;
+    margin-top: 20px;
+  }
+
+  /* footer */
+  .footer {
+    height: auto;
+  }
+
+  .footer-container {
+    flex-direction: column;
+  }
+}
+
+/* TABLET */
+@media (max-width: 992px) {
+
+  /*hero*/
+  .hero {
+    gap: 30px;
+  }
+
+  .hero-title {
+    margin-left: 5%;
+  }
+
+  .hero .hero-title h1 {
+    font-size: 42px;
+  }
+
+  /*about erea*/
+  .about-erea01,
+  .about-erea-02 {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .about-img1,
+  .about-img2 {
+    width: 100%;
+    height: auto;
+  }
+
+  /*blogs*/
+  .cointaner-home-blog {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+  }
+
+  .card-home-blog {
+    width: 45%;
+  }
+
+  /* team*/
+  .team-section {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+  }
+
+  .team-card {
+    width: 45%;
+  }
+
+  .team-description h3 {
+    font-size: 24px;
+  }
+
+  /*want to work*/
+  .container-want-to-work {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .want-to-work-appointment {
+    padding-left: 0;
+    margin-top: 25px;
+  }
+
+  /*footer*/
+  .footer {
+    height: auto;
+  }
+}
+
